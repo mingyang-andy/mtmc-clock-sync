@@ -1,0 +1,9 @@
+# Python 3.10. The optional frame encoder has separate requirements.
+numpy>=1.24,<3
+pandas>=1.5,<3
+scipy>=1.10,<2
+Pillow>=9.4
+opencv-python>=4.7
+scikit-learn>=1.2,<2
+networkx>=3.0,<4
+motmetrics==1.4.0

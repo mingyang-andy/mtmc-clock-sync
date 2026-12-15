@@ -1,0 +1,37 @@
+# Local research inputs and predictions
+/dataset/
+/tracks/
+/features/
+/outputs/
+/runs/
+/weights/
+/models/
+/external/
+*.npz
+*.npy
+*.pth
+*.pt
+*.pkl
+*.avi
+*.mov
+*.mp4
+*.zip
+*.log
+*.pdf
+*.docx
+*.tex
+
+# Environments and credentials
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
