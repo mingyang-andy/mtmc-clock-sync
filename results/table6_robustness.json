@@ -1,0 +1,106 @@
+{
+  "recording_duration": {
+    "60s": {
+      "scenes": [
+        "S01",
+        "S04"
+      ],
+      "mean_idf1": {
+        "Ours": 71.821632285,
+        "Base": 69.971559935,
+        "Base + CLM": 66.04862665,
+        "Hybrid": 71.507742825
+      }
+    },
+    "120s": {
+      "scenes": [
+        "S01",
+        "S03",
+        "S04"
+      ],
+      "mean_idf1": {
+        "Ours": 62.046307123,
+        "Base": 61.254682033,
+        "Base + CLM": 56.600176637,
+        "Hybrid": 62.617368513
+      }
+    },
+    "full": {
+      "scenes": [
+        "S01",
+        "S03",
+        "S04"
+      ],
+      "mean_idf1": {
+        "Ours": 64.85262463,
+        "Base": 61.94856806,
+        "Base + CLM": 63.0122919,
+        "Hybrid": 65.428906267
+      }
+    }
+  },
+  "camera_subsets_relative_to_base": {
+    "Ours": {
+      "positive": 19,
+      "total": 20,
+      "median_gain_pp": 3.914023395
+    },
+    "Base + CLM": {
+      "positive": 11,
+      "total": 20,
+      "median_gain_pp": 0.216936595
+    }
+  },
+  "s01_in_range_5_or_10_s_mean_loss_pp": {
+    "Ours": 0.595559518,
+    "Base": 3.366345622,
+    "Base + prior (fixed)": 3.070394661,
+    "Base + CLM": 3.759359522
+  },
+  "homography_refit": [
+    {
+      "added_noise_px": 0.0,
+      "ours_idf1": 64.626451487,
+      "base_idf1": 61.839806503,
+      "ours_minus_base_pp": 2.786644983,
+      "ours_minus_appearance_pp": 8.29087688
+    },
+    {
+      "added_noise_px": 2.0,
+      "ours_idf1": 64.722636388,
+      "base_idf1": 61.639111109,
+      "ours_minus_base_pp": 3.083525279,
+      "ours_minus_appearance_pp": 8.387061781
+    },
+    {
+      "added_noise_px": 5.0,
+      "ours_idf1": 64.572845832,
+      "base_idf1": 61.517591733,
+      "ours_minus_base_pp": 3.055254099,
+      "ours_minus_appearance_pp": 8.237271226
+    },
+    {
+      "added_noise_px": 10.0,
+      "ours_idf1": 64.160186099,
+      "base_idf1": 61.571642078,
+      "ours_minus_base_pp": 2.588544021,
+      "ours_minus_appearance_pp": 7.824611492
+    },
+    {
+      "added_noise_px": 20.0,
+      "ours_idf1": 63.383276422,
+      "base_idf1": 61.986329872,
+      "ours_minus_base_pp": 1.39694655,
+      "ours_minus_appearance_pp": 7.047701816
+    }
+  ],
+  "appearance_backbone_ours_minus_base_pp": {
+    "ResNeXt101-IBN": 6.725308047,
+    "CLIP-ReID": 2.90405657
+  },
+  "threshold_transfer_mean_regret_pp": {
+    "Ours": 1.47792313,
+    "Base": 1.92122929,
+    "Base + CLM": 2.53871178
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "S01": {
+    "n_windows": 13,
+    "n_with_triangle": 13,
+    "static_triangles": 10,
+    "triangles_within_windows": 116,
+    "max_absolute_component_median": 0.0,
+    "component_changes": 0,
+    "adjacent_window_camera_pairs": 60
+  },
+  "S03": {
+    "n_windows": 15,
+    "n_with_triangle": 0,
+    "static_triangles": 0,
+    "triangles_within_windows": 0,
+    "max_absolute_component_median": null,
+    "component_changes": 0,
+    "adjacent_window_camera_pairs": 0
+  },
+  "S04": {
+    "n_windows": 13,
+    "n_with_triangle": 0,
+    "static_triangles": 11,
+    "triangles_within_windows": 0,
+    "max_absolute_component_median": 5.551115123125783e-17,
+    "component_changes": 8,
+    "adjacent_window_camera_pairs": 16
+  },
+  "S02": {
+    "n_windows": 13,
+    "n_with_triangle": 9,
+    "static_triangles": 4,
+    "triangles_within_windows": 14,
+    "max_absolute_component_median": 2.220446049250313e-16,
+    "component_changes": 15,
+    "adjacent_window_camera_pairs": 43
+  },
+  "S05": {
+    "n_windows": 27,
+    "n_with_triangle": 0,
+    "static_triangles": 2,
+    "triangles_within_windows": 0,
+    "max_absolute_component_median": 2.220446049250313e-16,
+    "component_changes": 21,
+    "adjacent_window_camera_pairs": 125
+  }
+}

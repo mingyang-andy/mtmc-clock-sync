@@ -1,0 +1,25 @@
+{
+  "scene": "S01",
+  "n_pairs": 89,
+  "n_tracks": 537,
+  "model_order": [
+    "nominal",
+    "linear",
+    "nearest_centre_earlier_on_tie"
+  ],
+  "median_absolute_lag_s": [
+    7.400000000000006,
+    0.5134002472462953,
+    0.5640099972229962
+  ],
+  "mean_absolute_lag_s": [
+    7.639325842696632,
+    1.310577151829116,
+    1.4651185546324652
+  ],
+  "smaller_lag_linear_tie_step": [
+    46,
+    5,
+    38
+  ]
+}

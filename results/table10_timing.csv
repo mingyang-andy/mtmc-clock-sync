@@ -1,0 +1,4 @@
+scene,cameras,tracklets,sync_estimation_s,prior_scoring_s,scored_pairs,linking_s,CLM_learning_s
+S01,5,537,90.0,1.6,39310,1.1,2.6
+S04,25,576,112.7,2.7,23086,0.7,1.6
+S05,19,2779,528.7,63.6,524522,70.0,19.8
