@@ -1,0 +1,263 @@
+{
+  "seed": 20261023,
+  "resamples": 1000,
+  "scenes": [
+    "S02",
+    "S05"
+  ],
+  "units": "Contrasts and percentile intervals in IDF1 percentage points.",
+  "estimands": "on/off = Full minus Base with/without the four rules. interaction = on minus off. policy_base and policy_full = enabled minus disabled. pooled is the equal mean of the two scene differences in each replicate.",
+  "design": "Post hoc. Connect GT identities through shared positive-overlap predictions within each arm. Union these links over the indicated arms within each scene. Include isolated GT as singletons. Draw as many connected components as observed, uniformly with replacement, using the same draw across arms in each graph.",
+  "diagnostics": "max_fraction is the largest share of GT identities in any one block. max_gt_detection_fraction is the largest share of GT detections.",
+  "limits": "Assignments, fragment allocation, overlap graph and pure false-track counts remain fixed. No reassignment or new-site inference. Few or dominant blocks make percentile intervals unstable. A single block gives no resampling information. The two graphs use the same seed but can have different units. Use only the four-arm graph for the paired interaction.",
+  "on_only": {
+    "arms": [
+      "Base4",
+      "Full4"
+    ],
+    "scenes": {
+      "S02": {
+        "n_gt": 145,
+        "n_blocks": 34,
+        "n_singletons": 27,
+        "max_block": 102,
+        "max_fraction": 0.7034482758620689,
+        "max_gt_detection_fraction": 0.6668734491315137,
+        "one_block_only": false,
+        "one_block_holds_majority_of_gt": true,
+        "point_idf1_percent": {
+          "Base4": 57.3733353094366,
+          "Full4": 62.56174272807869
+        }
+      },
+      "S05": {
+        "n_gt": 337,
+        "n_blocks": 8,
+        "n_singletons": 6,
+        "max_block": 329,
+        "max_fraction": 0.9762611275964391,
+        "max_gt_detection_fraction": 0.9868791458676606,
+        "one_block_only": false,
+        "one_block_holds_majority_of_gt": true,
+        "point_idf1_percent": {
+          "Base4": 33.81232838652673,
+          "Full4": 35.223601838247426
+        }
+      }
+    },
+    "contrasts": {
+      "on": {
+        "per_scene": {
+          "S02": {
+            "point": 5.188407418642093,
+            "ci95": [
+              -2.7705770540765418,
+              7.146107251562982
+            ],
+            "se": 3.1891510553692948
+          },
+          "S05": {
+            "point": 1.411273451720696,
+            "ci95": [
+              -3.5783929839198865,
+              1.4453870266562177
+            ],
+            "se": 1.7165149830958004
+          }
+        },
+        "pooled": {
+          "point": 3.2998404351813946,
+          "ci95": [
+            -2.0615928864962485,
+            4.249019004153864
+          ],
+          "se": 1.834451008842878
+        }
+      }
+    }
+  },
+  "all_four": {
+    "arms": [
+      "Base4",
+      "Full4",
+      "Base0",
+      "Full0"
+    ],
+    "scenes": {
+      "S02": {
+        "n_gt": 145,
+        "n_blocks": 30,
+        "n_singletons": 26,
+        "max_block": 112,
+        "max_fraction": 0.7724137931034483,
+        "max_gt_detection_fraction": 0.711299866386715,
+        "one_block_only": false,
+        "one_block_holds_majority_of_gt": true,
+        "point_idf1_percent": {
+          "Base4": 57.3733353094366,
+          "Full4": 62.56174272807869,
+          "Base0": 38.583144409110965,
+          "Full0": 38.51375705875285
+        }
+      },
+      "S05": {
+        "n_gt": 337,
+        "n_blocks": 6,
+        "n_singletons": 4,
+        "max_block": 331,
+        "max_fraction": 0.9821958456973294,
+        "max_gt_detection_fraction": 0.9900955183588597,
+        "one_block_only": false,
+        "one_block_holds_majority_of_gt": true,
+        "point_idf1_percent": {
+          "Base4": 33.81232838652673,
+          "Full4": 35.223601838247426,
+          "Base0": 17.623507932885506,
+          "Full0": 18.418385604216038
+        }
+      }
+    },
+    "contrasts": {
+      "on": {
+        "per_scene": {
+          "S02": {
+            "point": 5.188407418642093,
+            "ci95": [
+              -1.0164810000259703,
+              6.441973239077711
+            ],
+            "se": 2.4238014562279133
+          },
+          "S05": {
+            "point": 1.411273451720696,
+            "ci95": [
+              -1.2394530505109458,
+              1.429308044154169
+            ],
+            "se": 1.119320506598279
+          }
+        },
+        "pooled": {
+          "point": 3.2998404351813946,
+          "ci95": [
+            -0.5463221786064979,
+            3.903959810521871
+          ],
+          "se": 1.3315721446935762
+        }
+      },
+      "off": {
+        "per_scene": {
+          "S02": {
+            "point": -0.06938735035811305,
+            "ci95": [
+              -1.7487549040766566,
+              0.9364991169303485
+            ],
+            "se": 0.636341492483241
+          },
+          "S05": {
+            "point": 0.7948776713305321,
+            "ci95": [
+              0.10049608531381438,
+              0.8010694172088506
+            ],
+            "se": 0.2545419662494043
+          }
+        },
+        "pooled": {
+          "point": 0.36274516048620953,
+          "ci95": [
+            -0.6029916506429696,
+            0.8196222295751452
+          ],
+          "se": 0.3425695075860676
+        }
+      },
+      "interaction": {
+        "per_scene": {
+          "S02": {
+            "point": 5.257794769000206,
+            "ci95": [
+              0.13138606694564273,
+              6.360441019414871
+            ],
+            "se": 2.13853673285484
+          },
+          "S05": {
+            "point": 0.6163957803901638,
+            "ci95": [
+              -1.4710652559720154,
+              0.6411811810533306
+            ],
+            "se": 0.8754900756317893
+          }
+        },
+        "pooled": {
+          "point": 2.937095274695185,
+          "ci95": [
+            -0.2128175184062581,
+            3.466888594965894
+          ],
+          "se": 1.1530505583376547
+        }
+      },
+      "policy_base": {
+        "per_scene": {
+          "S02": {
+            "point": 18.790190900325634,
+            "ci95": [
+              12.098272199277083,
+              48.967028593843615
+            ],
+            "se": 11.842830943147664
+          },
+          "S05": {
+            "point": 16.188820453641224,
+            "ci95": [
+              15.315964236725677,
+              55.037135956822276
+            ],
+            "se": 14.899087169361042
+          }
+        },
+        "pooled": {
+          "point": 17.489505676983427,
+          "ci95": [
+            14.1287714042045,
+            46.429864902792964
+          ],
+          "se": 9.525256795184001
+        }
+      },
+      "policy_full": {
+        "per_scene": {
+          "S02": {
+            "point": 24.04798566932584,
+            "ci95": [
+              18.384852967905793,
+              49.33773877461686
+            ],
+            "se": 9.863329702223917
+          },
+          "S05": {
+            "point": 16.805216234031388,
+            "ci95": [
+              15.957222482256906,
+              53.65526691278421
+            ],
+            "se": 14.037634675977952
+          }
+        },
+        "pooled": {
+          "point": 20.426600951678616,
+          "ci95": [
+            17.556291613101937,
+            46.524124353352434
+          ],
+          "se": 8.59834827088098
+        }
+      }
+    }
+  }
+}

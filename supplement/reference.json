@@ -1,0 +1,69 @@
+{
+  "protocol": "Post hoc diagnostic, validation scenes only. Original features, nominal time (Base) or saved clock curves + full prior (Ours). No refitting. Policy OFF retains all mandatory AIC22 evaluator filters. Percent scores.",
+  "tau": 0.5,
+  "clock_file_sha256": "9c89fe8172599d21a71fcc07988bbd03219c1df66ecd3c89e8f2fe93778fc862",
+  "policy_sha256": "cb73cf637608389be9590809ad0d6f9d80dfa4d121b3a31afde6946102e4c3be",
+  "evaluator_sha256": "bfb89ebe3404c91903e379dc60d2aa5ef99584326891d14331be63d156e7dee4",
+  "scenes": {
+    "S02": {
+      "ON": {
+        "before": {
+          "idf1": 57.373335309999995,
+          "idp": 51.5661275,
+          "idr": 64.65451422000001
+        },
+        "ours": {
+          "idf1": 62.561742730000006,
+          "idp": 56.09432962,
+          "idr": 70.71483106999999
+        },
+        "difference_pp": 5.188407420000011
+      },
+      "OFF": {
+        "before": {
+          "idf1": 38.583144409999996,
+          "idp": 28.322201619999998,
+          "idr": 60.50295858
+        },
+        "ours": {
+          "idf1": 38.513757059999996,
+          "idp": 28.101165950000002,
+          "idr": 61.185340710000006
+        },
+        "difference_pp": -0.06938734999999951
+      }
+    },
+    "S05": {
+      "ON": {
+        "before": {
+          "idf1": 33.812328390000005,
+          "idp": 28.736077189999996,
+          "idr": 41.066814210000004
+        },
+        "ours": {
+          "idf1": 35.22360184,
+          "idp": 30.22778746,
+          "idr": 42.19771267
+        },
+        "difference_pp": 1.411273449999996
+      },
+      "OFF": {
+        "before": {
+          "idf1": 17.623507930000002,
+          "idp": 11.06992441,
+          "idr": 43.19667297
+        },
+        "ours": {
+          "idf1": 18.4183856,
+          "idp": 11.59535134,
+          "idr": 44.75135434
+        },
+        "difference_pp": 0.7948776699999982
+      }
+    }
+  },
+  "mean_gap_pp": {
+    "ON": 3.2998404350000037,
+    "OFF": 0.36274515999999934
+  }
+}

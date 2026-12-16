@@ -1,0 +1,214 @@
+{
+  "protocol_sha256": "55abb0ae97a1521fd309ca92888c269f2cea4524cf4606c85a09d6ce715d0cac",
+  "towns": {
+    "Town01": {
+      "cameras": 4,
+      "clean_candidates": 6,
+      "fixed_cross_group_pairs": 4,
+      "times_per_pair": 8,
+      "input": {
+        "rows": 57539,
+        "invalid_projection": 0,
+        "duplicate_local_frame": 0,
+        "local_tracks": 239
+      },
+      "nominal": {
+        "cameras_with_estimates": 4,
+        "accepted_edges": 6,
+        "accepted_pair_windows": 60,
+        "cameras_verified": 4,
+        "n": 32,
+        "raw_mae_s": 0.0,
+        "mae_s": 0.0956060226288411
+      },
+      "constant": {
+        "cameras_with_estimates": 4,
+        "accepted_edges": 6,
+        "accepted_pair_windows": 66,
+        "cameras_verified": 4,
+        "n": 32,
+        "raw_mae_s": 5.0,
+        "mae_s": 0.0974463974562374
+      },
+      "step": {
+        "cameras_with_estimates": 4,
+        "accepted_edges": 6,
+        "accepted_pair_windows": 66,
+        "cameras_verified": 4,
+        "n": 32,
+        "raw_mae_s": 2.5,
+        "mae_s": 0.08137653779157716
+      }
+    },
+    "Town02": {
+      "cameras": 3,
+      "clean_candidates": 3,
+      "fixed_cross_group_pairs": 2,
+      "times_per_pair": 8,
+      "input": {
+        "rows": 64093,
+        "invalid_projection": 0,
+        "duplicate_local_frame": 0,
+        "local_tracks": 174
+      },
+      "nominal": {
+        "cameras_with_estimates": 3,
+        "accepted_edges": 3,
+        "accepted_pair_windows": 18,
+        "cameras_verified": 3,
+        "n": 16,
+        "raw_mae_s": 0.0,
+        "mae_s": 1.48968984962406
+      },
+      "constant": {
+        "cameras_with_estimates": 3,
+        "accepted_edges": 3,
+        "accepted_pair_windows": 26,
+        "cameras_verified": 1,
+        "n": 16,
+        "raw_mae_s": 5.0,
+        "mae_s": 1.6452978806352796
+      },
+      "step": {
+        "cameras_with_estimates": 3,
+        "accepted_edges": 3,
+        "accepted_pair_windows": 25,
+        "cameras_verified": 2,
+        "n": 16,
+        "raw_mae_s": 2.5,
+        "mae_s": 0.8124958375986917
+      }
+    },
+    "Town03": {
+      "cameras": 8,
+      "clean_candidates": 28,
+      "fixed_cross_group_pairs": 16,
+      "times_per_pair": 8,
+      "input": {
+        "rows": 192994,
+        "invalid_projection": 0,
+        "duplicate_local_frame": 0,
+        "local_tracks": 711
+      },
+      "nominal": {
+        "cameras_with_estimates": 8,
+        "accepted_edges": 28,
+        "accepted_pair_windows": 274,
+        "cameras_verified": 8,
+        "n": 128,
+        "raw_mae_s": 0.0,
+        "mae_s": 0.128836286949507
+      },
+      "constant": {
+        "cameras_with_estimates": 8,
+        "accepted_edges": 28,
+        "accepted_pair_windows": 296,
+        "cameras_verified": 8,
+        "n": 128,
+        "raw_mae_s": 5.0,
+        "mae_s": 0.16028543411696505
+      },
+      "step": {
+        "cameras_with_estimates": 8,
+        "accepted_edges": 28,
+        "accepted_pair_windows": 293,
+        "cameras_verified": 8,
+        "n": 128,
+        "raw_mae_s": 2.5,
+        "mae_s": 0.26016605694596673
+      }
+    },
+    "Town04": {
+      "cameras": 4,
+      "clean_candidates": 6,
+      "fixed_cross_group_pairs": 4,
+      "times_per_pair": 8,
+      "input": {
+        "rows": 35816,
+        "invalid_projection": 0,
+        "duplicate_local_frame": 0,
+        "local_tracks": 140
+      },
+      "nominal": {
+        "cameras_with_estimates": 4,
+        "accepted_edges": 6,
+        "accepted_pair_windows": 41,
+        "cameras_verified": 4,
+        "n": 32,
+        "raw_mae_s": 0.0,
+        "mae_s": 0.2875039551773879
+      },
+      "constant": {
+        "cameras_with_estimates": 4,
+        "accepted_edges": 6,
+        "accepted_pair_windows": 46,
+        "cameras_verified": 4,
+        "n": 32,
+        "raw_mae_s": 5.0,
+        "mae_s": 0.6335518574753398
+      },
+      "step": {
+        "cameras_with_estimates": 4,
+        "accepted_edges": 6,
+        "accepted_pair_windows": 46,
+        "cameras_verified": 4,
+        "n": 32,
+        "raw_mae_s": 2.5,
+        "mae_s": 0.41897563491665313
+      }
+    },
+    "Town05": {
+      "cameras": 6,
+      "clean_candidates": 15,
+      "fixed_cross_group_pairs": 9,
+      "times_per_pair": 8,
+      "input": {
+        "rows": 113413,
+        "invalid_projection": 0,
+        "duplicate_local_frame": 0,
+        "local_tracks": 395
+      },
+      "nominal": {
+        "cameras_with_estimates": 6,
+        "accepted_edges": 15,
+        "accepted_pair_windows": 150,
+        "cameras_verified": 6,
+        "n": 72,
+        "raw_mae_s": 0.0,
+        "mae_s": 0.150838318817356
+      },
+      "constant": {
+        "cameras_with_estimates": 6,
+        "accepted_edges": 15,
+        "accepted_pair_windows": 165,
+        "cameras_verified": 6,
+        "n": 72,
+        "raw_mae_s": 5.0,
+        "mae_s": 0.09378797896952938
+      },
+      "step": {
+        "cameras_with_estimates": 6,
+        "accepted_edges": 15,
+        "accepted_pair_windows": 165,
+        "cameras_verified": 6,
+        "n": 72,
+        "raw_mae_s": 2.5,
+        "mae_s": 0.1562773868173153
+      }
+    }
+  },
+  "mean_by_town": {
+    "nominal": {
+      "raw_mae_s": 0.0,
+      "mae_s": 0.43049488663943036
+    },
+    "constant": {
+      "raw_mae_s": 5.0,
+      "mae_s": 0.5260739097306703
+    },
+    "step": {
+      "raw_mae_s": 2.5,
+      "mae_s": 0.3458582908140408
+    }
+  }
+}
