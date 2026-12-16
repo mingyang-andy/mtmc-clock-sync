@@ -35,3 +35,12 @@ __pycache__/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Supplement reruns and private evaluation files
+/supplement/private/
+/supplement/code/
+/supplement/synthetic_inputs/train/
+/supplement/synthetic_inputs/calibration/
+/supplement/synthetic_inputs/seqinfos/
+/supplement/*.expected.json
+track1*.txt

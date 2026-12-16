@@ -1,1 +1,3 @@
 * text=auto eol=lf
+# Preserve the exact recorded protocol bytes used by verify_summary.py.
+/supplement/synthetic_protocol.txt -text

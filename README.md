@@ -4,6 +4,25 @@ This repository contains the offline association and evaluation code used in the
 
 **Start here:** [synthetic tests](tests) · [frozen configurations](semantic_vehicle/tools/final_table.py) · [aggregate results](results/README.md) · [optional feature extraction](frontend/README.md)
 
+## Check the additional experiments
+
+The [supplement](supplement/README.md) contains experiment scripts, saved clock estimates and aggregate measurements. Run the following checks from this directory with the Python standard library. They do not download data or contact an evaluation server.
+
+~~~sh
+python supplement/verify_summary.py
+python supplement/verify_timing.py
+~~~
+
+| Experiment | Result | Interpretation |
+| --- | --- | --- |
+| [Synthehicle timing](results/table9_synthehicle.csv) | Mean error fell from 5.00 to 0.53 s for constant offsets and from 2.50 to 0.35 s for midpoint steps. | Five simulated towns, 25 cameras and local annotated tracks. On synchronized data, correction introduced 0.43 s of error even though every camera passed verification. |
+| [CityFlowV2 association](results/table7b_validation.csv) | Mean IDF1 was 48.89 for the full model, 48.86 without travel time and 50.17 with the nearest window center. | Each comparison changes one setting. These checks used previously consulted validation scenes. |
+| [Output policy](results/table8b_policy.csv) | The difference between the full model and Base rose from 0.36 to 3.30 points as the four shared steps were applied. | Both methods retain the official evaluator filters. The step increments depend on order. |
+
+The main comparison uses equal scene weights. Its conditional 95% interval is [0.19, 6.36] IDF1 points for individual vehicle resampling and [−2.06, 4.25] for [connected groups](supplement/blocks.json). The largest group in S05 contains 329 of 337 identities. Neither interval measures transfer to new sites.
+
+For the official test scene, see [S06 submission format and historical scores](supplement/S06.md). Prediction files remain private. The association implementation used for these analyses is pinned at [9c7524c](https://github.com/mingyang-andy/mtmc-clock-sync/tree/9c7524c980f65a82d0676d9294816f49ffe4f06f).
+
 ## Run without CityFlow
 
 Use Python 3.10 in a virtual environment. Run these commands from the repository root.
@@ -53,7 +72,7 @@ python run.py --scenes S02 S05 --methods appearance base clm clm-sync hybrid ver
 # Fixed and separately tuned components in Table 3
 python run.py --scenes S01 S03 S04 S02 S05 --methods base sync prior ours prior-tuned --evaluate --out outputs/components
 
-# Table 7, the full model plus 14 one-factor development variants
+# Table 7A, the full model plus 14 one-factor development variants
 python run.py --scenes S01 S03 S04 --methods ours --ablations --evaluate --out outputs/ablations
 ```
 
@@ -102,8 +121,8 @@ python run.py --scenes S01 S04 --duration 60 --tracking tracks60 --features feat
 
 ## Results and scope
 
-The [results directory](results/) contains aggregate measurements from the study. The portable runner replaces internal experiment orchestration and reads tracklets and descriptors directly. It preserves the frozen association settings. The historical output-policy sweeps used earlier identity assignments at 0.85. Their aggregate effects in Table 8 cannot be added to the main gain at 0.50. The release includes the policy operations, grids and fitting functions in [output_policy.py](semantic_vehicle/tools/output_policy.py).
+The [results directory](results/) contains aggregate measurements from the study. The portable runner replaces internal experiment orchestration and reads tracklets and descriptors directly. It preserves the frozen association settings. The historical output-policy sweeps used earlier identity assignments at 0.85. Their aggregate effects in Table 8A cannot be added to the main gain at 0.50. The release includes the policy operations, grids and fitting functions in [output_policy.py](semantic_vehicle/tools/output_policy.py).
 
-For S02 and S05 the mean IDF1 was 45.59 for Base and 48.89 for Ours. Both scene-specific intervals for this difference include zero. Both validation scenes informed earlier development decisions. These results leave transfer to new sites open. The verification rule rejected all evaluation corrections. Heading alone matched the full prior on average on the three development scenes. Interpolation uses future observations, and the CPU measurements cover offline association only.
+For S02 and S05 the mean IDF1 was 45.59 for Base and 48.89 for Ours. Both scene-specific intervals for this difference include zero. Both validation scenes informed earlier development decisions. These results leave transfer to new sites open. The verification rule rejected all estimated corrections in S02 and S05. Heading alone matched the full prior on average on the three development scenes. Interpolation uses future observations, and the CPU measurements cover offline association only.
 
 The released entry point was checked against the study's cached S02 inputs. It matched all eight reported IDF1 scores, all reported IDP and IDR values, and the four paired S02 confidence intervals. The full two-scene experiment is computationally expensive, especially on S05.
