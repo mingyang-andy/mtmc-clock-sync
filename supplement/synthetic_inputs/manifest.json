@@ -1,0 +1,1471 @@
+{
+  "dataset": "Synthehicle",
+  "authors": "Fabian Herzog et al.",
+  "source": "https://huggingface.co/datasets/fubel/synthehicle",
+  "revision": "e686f5854a10b139b3127b4206199f32b69bb673",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "evaluation_instructions": "https://github.com/fubel/synthehicle/wiki/Evaluation",
+  "selection": "All overlapping day scenes with author-released train MOT ground truth",
+  "cameras": {
+    "Town01": 4,
+    "Town02": 3,
+    "Town03": 8,
+    "Town04": 4,
+    "Town05": 6
+  },
+  "complete": true,
+  "url_prefix": "https://huggingface.co/datasets/fubel/synthehicle/resolve/e686f5854a10b139b3127b4206199f32b69bb673/",
+  "files": [
+    {
+      "path": "calibration/overlapping/Town01/camera_info/camera_1.txt",
+      "source_sha256": "7f4ba322de01423462b57d2d090fa805439197d100f59c65cb50a72fd94031c2",
+      "source_bytes": 1238,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "f7f1ea072175e71c1ae1f6a1475f58846020b47b8541f30f5c9de14c2ec2872b",
+      "bytes": 1038,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 1.632885152957897e-05
+      }
+    },
+    {
+      "path": "seqinfos/Town01-O-day/Town01-O-day-C01/seqinfo.ini",
+      "source_sha256": "ef427f5b83fbaa7325c464b61a0856b0a951c6fb2f13ee8050cd58a70cce9c5e",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "dd787f9d6009a34ef29fa6fd1bdb82a175fe1e63e5cea4322255329bba3f4bc8",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town01-O-day/C01/gt/gt.txt",
+      "source_sha256": "d518f80f54ad7fd2ace752cc1ca503a1a587610fbdf0607d9b77e608e097be0d",
+      "source_bytes": 360182,
+      "extraction": "verbatim",
+      "sha256": "d518f80f54ad7fd2ace752cc1ca503a1a587610fbdf0607d9b77e608e097be0d",
+      "bytes": 360182,
+      "validation": {
+        "rows": 11006,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town01/camera_info/camera_2.txt",
+      "source_sha256": "c224830050b6629273ceb98c2aececa1c7929eb7d98a37cdb41e6496af278e22",
+      "source_bytes": 1238,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "552bf9903c592071e5728033a837701721e9a9ca8b2fe86154739a4a56b19252",
+      "bytes": 1038,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 5.7605560641604825e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town01-O-day/Town01-O-day-C02/seqinfo.ini",
+      "source_sha256": "e98951eecc7cfe77de80ff18564e591891f5c7ff3f55b4b0ae73b800c8c95379",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "bb819b6ba06f9832f6470dc1eceeb04b57112140f09e95851adf4720fa130328",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town01-O-day/C02/gt/gt.txt",
+      "source_sha256": "37aff8cb1348f4f5523864652840ec46432fc510d9c34b267c6f35ec26bb629b",
+      "source_bytes": 579894,
+      "extraction": "verbatim",
+      "sha256": "37aff8cb1348f4f5523864652840ec46432fc510d9c34b267c6f35ec26bb629b",
+      "bytes": 579894,
+      "validation": {
+        "rows": 17412,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town01/camera_info/camera_3.txt",
+      "source_sha256": "546fa4621260203334dbabd3eaaab2d72a05a9d548782bfab860eb96cfc888e7",
+      "source_bytes": 1247,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "fa8c6a969e3a2857232eb95b714279355b750f8eee13dea09ba2a521dcc985b0",
+      "bytes": 1047,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 2.156369419026305e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town01-O-day/Town01-O-day-C03/seqinfo.ini",
+      "source_sha256": "6bc3dd16ca403760a692021cd00bbe867395958a49a99d5f15644bce7214bad0",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "e4fa3ee9f3c925a12e58ce66f56f6015525ca1e388c693c32851df01579a7677",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town01-O-day/C03/gt/gt.txt",
+      "source_sha256": "32b148fe0f4c340e10c5f3e7a9b85f4ce4356506e4c3ef6396b15318e457a0e8",
+      "source_bytes": 476516,
+      "extraction": "verbatim",
+      "sha256": "32b148fe0f4c340e10c5f3e7a9b85f4ce4356506e4c3ef6396b15318e457a0e8",
+      "bytes": 476516,
+      "validation": {
+        "rows": 14484,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town01/camera_info/camera_4.txt",
+      "source_sha256": "f7d3c22f73312573c84f2a48f49ac3f3accc0ac3db1568a27529bee542162e9a",
+      "source_bytes": 1243,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "5aed352c9a90aa1a89f903eadc5d510a1b22ed6799270d29219353827023d80d",
+      "bytes": 1043,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 3.813247076323023e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town01-O-day/Town01-O-day-C04/seqinfo.ini",
+      "source_sha256": "30dc459a605d1f9066bb52c2c1c48b5a94ac78b881451c2cca3a3f0537d9a2cc",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "128303af8de69d07bfe41626d3e0263c35f5f220868d43b90dbad6cd5ecbb377",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town01-O-day/C04/gt/gt.txt",
+      "source_sha256": "b57c3463418ba55829ac1f0e5acfbc09916bd9baefa5389c55e7986da584d284",
+      "source_bytes": 501972,
+      "extraction": "verbatim",
+      "sha256": "b57c3463418ba55829ac1f0e5acfbc09916bd9baefa5389c55e7986da584d284",
+      "bytes": 501972,
+      "validation": {
+        "rows": 14637,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town02/camera_info/camera_1.txt",
+      "source_sha256": "7101baadeaa10c5fb6ee420ccc9f12bf97aa37fa6657ed63805d2c9665a0c55b",
+      "source_bytes": 1238,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "d950d5df774051922b9a78becb047b9621b49822dd723244ea07a00b57ec5d57",
+      "bytes": 1038,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 1.2418841265571245e-05
+      }
+    },
+    {
+      "path": "seqinfos/Town02-O-day/Town02-O-day-C01/seqinfo.ini",
+      "source_sha256": "d128139a20d248a03d97250f8a982630dc9bfeb44cef7100f61ab8d170e4b878",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "9d38527ee3766bd7854d29cfc89c9ca8a4672e34806ab7bddbe03a4c6272bf90",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town02-O-day/C01/gt/gt.txt",
+      "source_sha256": "422f19b2b783bc06228f9505a2bd4b724a2427f11d07443852887d476cd5df11",
+      "source_bytes": 887757,
+      "extraction": "verbatim",
+      "sha256": "422f19b2b783bc06228f9505a2bd4b724a2427f11d07443852887d476cd5df11",
+      "bytes": 887757,
+      "validation": {
+        "rows": 25870,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town02/camera_info/camera_2.txt",
+      "source_sha256": "2e56073b3373e63809d02d38bd6749f55cc9b9ef79d4f2a05f1dd547755dff72",
+      "source_bytes": 1238,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "777646d161479c0b3c14c72229b165f91c2d1a6153bcd9df57093e7b3e071186",
+      "bytes": 1038,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 7.4901720097386715e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town02-O-day/Town02-O-day-C02/seqinfo.ini",
+      "source_sha256": "6e93b7372e7a97baadec1819b221dbe0468c02aedcc00f4253b1e9cc80873fe9",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "99f83da346a5a423e6b2c273ca05951c6877898ce6da0eec959dd61a5dfc2697",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town02-O-day/C02/gt/gt.txt",
+      "source_sha256": "a09aa499ca9b368f2527394b1c02d8bfa5ba90133892033dffaf1bab159b034e",
+      "source_bytes": 1019192,
+      "extraction": "verbatim",
+      "sha256": "a09aa499ca9b368f2527394b1c02d8bfa5ba90133892033dffaf1bab159b034e",
+      "bytes": 1019192,
+      "validation": {
+        "rows": 29378,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town02/camera_info/camera_3.txt",
+      "source_sha256": "4c509c758d14c4855c21bfe62d59738d3be6ced78de3281f6511cabbe8a54a70",
+      "source_bytes": 1236,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "2f46e51c6bdff4e47c4a868f05525085e9997294d6705b79a2afa36e4e51e879",
+      "bytes": 1036,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 1.0043637530543492e-05
+      }
+    },
+    {
+      "path": "seqinfos/Town02-O-day/Town02-O-day-C03/seqinfo.ini",
+      "source_sha256": "aa0ba3908b801b3d1f9ca0d198fc1b1cf05d202115382b37ded8e394d37185f0",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "00f139d4c296c07802baa8a61ded638051591c3afcb000ec556b45fd7b6711db",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town02-O-day/C03/gt/gt.txt",
+      "source_sha256": "488e15374734c67bd3a9ee014bca6cf1e1dca6f1b32c22d7d5f38dca1c8aa040",
+      "source_bytes": 310103,
+      "extraction": "verbatim",
+      "sha256": "488e15374734c67bd3a9ee014bca6cf1e1dca6f1b32c22d7d5f38dca1c8aa040",
+      "bytes": 310103,
+      "validation": {
+        "rows": 8845,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town03/camera_info/camera_1.txt",
+      "source_sha256": "8fef671ab3a312a078ef30faa061890691ec79a8733ba94c137c3adbf5dac4cb",
+      "source_bytes": 1237,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "7ddf5a9311963af8aea39438935f9fae7fe0ef6bbc495b9ec450c04d769d14fd",
+      "bytes": 1037,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 4.6959690394032805e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town03-O-day/Town03-O-day-C01/seqinfo.ini",
+      "source_sha256": "43c4ef98d02b716532b8328aec7ed0c32695f8a2e5fd3abf67f80451552fe975",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "b60d7508240c22389bb23cc107ca7dde43f8ec13d557c1794c8c179dc967e2cb",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town03-O-day/C01/gt/gt.txt",
+      "source_sha256": "ca23d9c23a9ea56fd3fadb3047cf180f16403c01d798a652262777ec7354359c",
+      "source_bytes": 900922,
+      "extraction": "verbatim",
+      "sha256": "ca23d9c23a9ea56fd3fadb3047cf180f16403c01d798a652262777ec7354359c",
+      "bytes": 900922,
+      "validation": {
+        "rows": 26137,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town03/camera_info/camera_2.txt",
+      "source_sha256": "4d11f28b576b4053d48770f82878c9e0de0e4f94027fde6370fdb55bf9dbbf85",
+      "source_bytes": 1236,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "28ef536effeb5e9b48f1c390be6651a19406de352cf72add88cd42daf8021eff",
+      "bytes": 1036,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 4.723268276052295e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town03-O-day/Town03-O-day-C02/seqinfo.ini",
+      "source_sha256": "92c1679d1508c9a6a378257a655d352682dfdc759a828d1db03dd0133095a30e",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "52de0c15ff8f0a61b1e21b625ba51e7b0263a0cb1998469b84dc52c918386239",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town03-O-day/C02/gt/gt.txt",
+      "source_sha256": "89a4b4a536d737e6a00dfbde9afae7933652754e8d359e9360369eff0a270e8c",
+      "source_bytes": 1193042,
+      "extraction": "verbatim",
+      "sha256": "89a4b4a536d737e6a00dfbde9afae7933652754e8d359e9360369eff0a270e8c",
+      "bytes": 1193042,
+      "validation": {
+        "rows": 35249,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town03/camera_info/camera_3.txt",
+      "source_sha256": "e1daca1cf5da847d5f507a194433735fbfa5425f9c72c357f386d8ffcba13d3e",
+      "source_bytes": 1237,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "6c932b1710a945555ccfb9422c5ecc6841e693895853a712e83a0c5692f842fc",
+      "bytes": 1037,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 4.854512425822577e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town03-O-day/Town03-O-day-C03/seqinfo.ini",
+      "source_sha256": "61b6563672d6c6c01a2129bd3c40f7f4490f35943edbcb3505ed4847259d5f7b",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "ae6bbc66a386acc38895fb0659b09938e769dce95f900cd4af616b75f4256dbe",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town03-O-day/C03/gt/gt.txt",
+      "source_sha256": "01815019895a5f5101374b123dbb92977088be3cdcb9817ffb2dce8f265572f1",
+      "source_bytes": 803221,
+      "extraction": "verbatim",
+      "sha256": "01815019895a5f5101374b123dbb92977088be3cdcb9817ffb2dce8f265572f1",
+      "bytes": 803221,
+      "validation": {
+        "rows": 23736,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town03/camera_info/camera_4.txt",
+      "source_sha256": "9251b1e27de5c0ae75ce14dd4382197158a496e924dc3385de14ef752d5cabb5",
+      "source_bytes": 1235,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "1aaaa0365286530fd914fc536c3aaef56b17b1e1eab11782df1643f8396d6323",
+      "bytes": 1035,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 1.6787076333457662e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town03-O-day/Town03-O-day-C04/seqinfo.ini",
+      "source_sha256": "5b18d2db359c3a604861c855fe458a6788cfb8a66ecc2069bd3da09a66efc9ee",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "1186b5a75be17465ed0e5fbe38497220d335a40725888fd3e11565a5cd6f9796",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town03-O-day/C04/gt/gt.txt",
+      "source_sha256": "a1981c9dc4fd7d930b9960590bdf400f27e440774ce445d71404b939734e5e2d",
+      "source_bytes": 769218,
+      "extraction": "verbatim",
+      "sha256": "a1981c9dc4fd7d930b9960590bdf400f27e440774ce445d71404b939734e5e2d",
+      "bytes": 769218,
+      "validation": {
+        "rows": 22587,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town03/camera_info/camera_5.txt",
+      "source_sha256": "dcb080653d52fae406aad32b7081d41fbc8c039fdaee27ee592a83b6d5278cdd",
+      "source_bytes": 1246,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "0bfe69c50359d66cc3c96c2f905fc0d43bf6354e705f8d0584b951dadecdad56",
+      "bytes": 1046,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 2.4514194052471794e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town03-O-day/Town03-O-day-C05/seqinfo.ini",
+      "source_sha256": "adde78d9dd5312f4158fe6c6aa87826ca9c0bafb3fea53f5ed822625e7154dcb",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "eeb81fcbbb91d1079f1364042ff6209f1c389c429dfb87927ba380ce7f29dec9",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town03-O-day/C05/gt/gt.txt",
+      "source_sha256": "835c8aae5a0e80ec1fcc6aa271d74f83c2484892657524449b899b4069761485",
+      "source_bytes": 687484,
+      "extraction": "verbatim",
+      "sha256": "835c8aae5a0e80ec1fcc6aa271d74f83c2484892657524449b899b4069761485",
+      "bytes": 687484,
+      "validation": {
+        "rows": 19992,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town03/camera_info/camera_6.txt",
+      "source_sha256": "55deb84c99f7fa87428fc1af83eceab5470a6e9e2828defc2dddd5370e3087ba",
+      "source_bytes": 1244,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "d8e00ccddf6469c4f8fd4879b27f728f1c29d9f4595c1bfda5e4e9f80ce5d01e",
+      "bytes": 1044,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 1.3244604929241177e-05
+      }
+    },
+    {
+      "path": "seqinfos/Town03-O-day/Town03-O-day-C06/seqinfo.ini",
+      "source_sha256": "b6294278211721c48e54042df1bf6bbc27afa89b7a3f8f4cb9f20970064e9e48",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "0757af20d6c9eaa94714f7d1fc4fa961c77eb3f7515248e8ff64dcdb938627d5",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town03-O-day/C06/gt/gt.txt",
+      "source_sha256": "bac4270f6af0f6e905ce043098c3b087989d796a2e0e05b30d4874570de2c639",
+      "source_bytes": 833931,
+      "extraction": "verbatim",
+      "sha256": "bac4270f6af0f6e905ce043098c3b087989d796a2e0e05b30d4874570de2c639",
+      "bytes": 833931,
+      "validation": {
+        "rows": 24506,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town03/camera_info/camera_7.txt",
+      "source_sha256": "b28af5dc0da10a6ae4f913b2e8d7e1736fe2c4fa6de2d2cd8136f54095d6c051",
+      "source_bytes": 1245,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "93505117e33770327d354f30aae80049b42426c42c78ab05acacf7c47f7a8dac",
+      "bytes": 1045,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 5.320429693256301e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town03-O-day/Town03-O-day-C07/seqinfo.ini",
+      "source_sha256": "69d7b2fb3016ac4d2f87e64392d2b9181bd8a00fb86dca16e3376158a05aee60",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "852bed7b6fd6ab2ca431a0be2b59eae18428e3808be5a51f9da8d690d8de0c20",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town03-O-day/C07/gt/gt.txt",
+      "source_sha256": "4647287b2f3737161426d3226658548e4120c23394059f0fbe7b529a11911c82",
+      "source_bytes": 779880,
+      "extraction": "verbatim",
+      "sha256": "4647287b2f3737161426d3226658548e4120c23394059f0fbe7b529a11911c82",
+      "bytes": 779880,
+      "validation": {
+        "rows": 22864,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town03/camera_info/camera_8.txt",
+      "source_sha256": "fbbbcb71be51b61022726412c6bd4f4b785458c644c3412fdbe3209502ca0bd0",
+      "source_bytes": 1241,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "530cc8c4ca30496664fc75ed090335502fe07ef35eaef16c210f5a5cc136dc81",
+      "bytes": 1041,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 3.3065278728372505e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town03-O-day/Town03-O-day-C08/seqinfo.ini",
+      "source_sha256": "cc2e39eaabf8ca9654c445c5729758d94c949e9078332c6ec89a98a69f0c3848",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "a9f998373be486547c5f67bb2ec1b8588ef0b44bc9a176a559e1932006e2b245",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town03-O-day/C08/gt/gt.txt",
+      "source_sha256": "59f2c6b396e109b4c0c8a483d2c1c8492cd03deaec62b33ce9016d670d4943f6",
+      "source_bytes": 612221,
+      "extraction": "verbatim",
+      "sha256": "59f2c6b396e109b4c0c8a483d2c1c8492cd03deaec62b33ce9016d670d4943f6",
+      "bytes": 612221,
+      "validation": {
+        "rows": 17923,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town04/camera_info/camera_1.txt",
+      "source_sha256": "39fb5872f452a6d9b7b362e7b52b4d948961e4f001ee2b8a7687284981f496cc",
+      "source_bytes": 1239,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "21a667c2c2c24719ba1f8b0a98da70960a19f432535e9d78c6927ea4dc147761",
+      "bytes": 1039,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 3.413806683738585e-05
+      }
+    },
+    {
+      "path": "seqinfos/Town04-O-day/Town04-O-day-C01/seqinfo.ini",
+      "source_sha256": "dbfed33741676418433507a73e1f5be0da88a018a19f72775c4ddbfac73b93f8",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "c9aa8c74ddc637fe865c9e5e76bf20fce5782e9732f4fa567831f5c428f06651",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town04-O-day/C01/gt/gt.txt",
+      "source_sha256": "6fc56217d08f11ca6edeb99b62c31ffe8acf2359f93d6f6134a58504258b7cee",
+      "source_bytes": 362238,
+      "extraction": "verbatim",
+      "sha256": "6fc56217d08f11ca6edeb99b62c31ffe8acf2359f93d6f6134a58504258b7cee",
+      "bytes": 362238,
+      "validation": {
+        "rows": 10435,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town04/camera_info/camera_2.txt",
+      "source_sha256": "d3d960cb4b8d5fb927285786ea686bd16e9eadceb34382c28eaa5cad0a863ddd",
+      "source_bytes": 1244,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "6da3eb55d1a33d5fefc355fff7a9a6ca22df849f511484d07470230572cdfa80",
+      "bytes": 1044,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 5.197389043587464e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town04-O-day/Town04-O-day-C02/seqinfo.ini",
+      "source_sha256": "8cf17d7f9e48b352315dbb65c75e620301ea09b6159819edd1ecd2d089a35a22",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "32db5477225f8cdce6ad32735f8788ff2766cf14aa78a59bcea8c4bf6eab8afc",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town04-O-day/C02/gt/gt.txt",
+      "source_sha256": "f3ef87dd1fe56217f0febe04b1c9ae0f1b5d3b4908fab02f1da5d18c052fc53c",
+      "source_bytes": 339283,
+      "extraction": "verbatim",
+      "sha256": "f3ef87dd1fe56217f0febe04b1c9ae0f1b5d3b4908fab02f1da5d18c052fc53c",
+      "bytes": 339283,
+      "validation": {
+        "rows": 9685,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town04/camera_info/camera_3.txt",
+      "source_sha256": "6c4944fdc57e9273bbe7f0ef56a46653d39bc1e481918fe9075e8c5efb4f4021",
+      "source_bytes": 1239,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "f574bca2d0c15e0574f03c73d4d821e20049e2e775289e534c642d55640d3115",
+      "bytes": 1039,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 2.72048000056202e-05
+      }
+    },
+    {
+      "path": "seqinfos/Town04-O-day/Town04-O-day-C03/seqinfo.ini",
+      "source_sha256": "766de43a4cf24ca19716db30eadbe20d31b7ced70c25a7dacd14490787bcf473",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "827421658e85c7a131e25f5c784d02d607b064b345513834a58dea58423bd1ba",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town04-O-day/C03/gt/gt.txt",
+      "source_sha256": "b9b62179f57010adc6c82cfc15b6e40babd7e79a993a0be5dbc1d03a1205bc2a",
+      "source_bytes": 242963,
+      "extraction": "verbatim",
+      "sha256": "b9b62179f57010adc6c82cfc15b6e40babd7e79a993a0be5dbc1d03a1205bc2a",
+      "bytes": 242963,
+      "validation": {
+        "rows": 6978,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town04/camera_info/camera_4.txt",
+      "source_sha256": "3cb23970e269acc270c816ac53425953624d8b5e2f1d98222d694eec90e391f3",
+      "source_bytes": 1231,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "aa83ca828a4bbb15ff8dd3556f0647ca8cd32df7d62aee3df8092a4c7a3017b1",
+      "bytes": 1031,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 2.360354255870334e-05
+      }
+    },
+    {
+      "path": "seqinfos/Town04-O-day/Town04-O-day-C04/seqinfo.ini",
+      "source_sha256": "3dc80bd5098834729dde2df902c9876b4685a9d6bad5c18b4e7da99893890350",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "7869b3d6d08152cbe53aeeeebdd781fa74d1243126bdd945003a026c4ad06083",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town04-O-day/C04/gt/gt.txt",
+      "source_sha256": "e49694877bbf5634c0ec769357291687ee788b3425eeb483d83e9a4ed905a300",
+      "source_bytes": 299812,
+      "extraction": "verbatim",
+      "sha256": "e49694877bbf5634c0ec769357291687ee788b3425eeb483d83e9a4ed905a300",
+      "bytes": 299812,
+      "validation": {
+        "rows": 8718,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town05/camera_info/camera_1.txt",
+      "source_sha256": "a815c5aa831bb6797ba5cc3da4cacb51f71853e2c0f7bbca168ccd41469249da",
+      "source_bytes": 1233,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "43656e4c4f180421d078097567f452361adff3189bbed3905be4639e85ab30b3",
+      "bytes": 1033,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 1.3238362726042396e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town05-O-day/Town05-O-day-C01/seqinfo.ini",
+      "source_sha256": "bcb428095261e5a5bd2ae6bba5f965669e2fb544d718f79ca3b46c6f8d15f5b5",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "67384c48ee9ec74bbe7c487b07dd0d78202c382185262a5e51125ad3749bc2bc",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town05-O-day/C01/gt/gt.txt",
+      "source_sha256": "13a4f23a89e85bac4d419b5c276a5cd38145125b8b43b20d32d97876e64b4777",
+      "source_bytes": 497451,
+      "extraction": "verbatim",
+      "sha256": "13a4f23a89e85bac4d419b5c276a5cd38145125b8b43b20d32d97876e64b4777",
+      "bytes": 497451,
+      "validation": {
+        "rows": 14474,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town05/camera_info/camera_2.txt",
+      "source_sha256": "ded23c942adb6e2796f8ed269fe56646e10ad9d067c1e5ea513e6ee6ef7dc5a1",
+      "source_bytes": 1238,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "dcee369465f7431f3d5a6aa0cd97fb51df89b88a2e2485a9a59455be3b272cc4",
+      "bytes": 1038,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 3.1572053558193147e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town05-O-day/Town05-O-day-C02/seqinfo.ini",
+      "source_sha256": "d63ecb276ca1ba859430e3fa93346489a02364f797ca57b6bfd4c2b4652b44a7",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "1f8a603d2c87b363e329794772bff94a611c5bfd44172b72ca69ce2397990317",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town05-O-day/C02/gt/gt.txt",
+      "source_sha256": "d79c457c1a04f754c4fea32fbd3cda147052a6278117544fbf0c084dcd8bff6a",
+      "source_bytes": 630305,
+      "extraction": "verbatim",
+      "sha256": "d79c457c1a04f754c4fea32fbd3cda147052a6278117544fbf0c084dcd8bff6a",
+      "bytes": 630305,
+      "validation": {
+        "rows": 18492,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town05/camera_info/camera_3.txt",
+      "source_sha256": "1a7eb1a054700471ca1dc6b8bab49990d59222acb296b93a6a5743223c054188",
+      "source_bytes": 1241,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "62d376ed5e3ce4a6c2bcf7b4cc1701bdb723030e66fb7973b7a22e9d16c86ab1",
+      "bytes": 1041,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 5.374389701273685e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town05-O-day/Town05-O-day-C03/seqinfo.ini",
+      "source_sha256": "0a5b8f495b3864309833301f5b7a4c193d8d55e012a03f5e2c32d0ca7fea5ada",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "69fa2cbfa3ecde311e980433fa40d12691801905bc803f31ae73a743c1571916",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town05-O-day/C03/gt/gt.txt",
+      "source_sha256": "2a087cf92b279579321efae22aa11bc53cee139dd18c38b881f359c37a0544f1",
+      "source_bytes": 853137,
+      "extraction": "verbatim",
+      "sha256": "2a087cf92b279579321efae22aa11bc53cee139dd18c38b881f359c37a0544f1",
+      "bytes": 853137,
+      "validation": {
+        "rows": 25221,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town05/camera_info/camera_4.txt",
+      "source_sha256": "5dc94d668caaa9157a16f76fab161c9fc78e8c814292b3a94bbe06c8eaad823e",
+      "source_bytes": 1233,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "37f2e8e2bf37e9c1079173d5b9cbea7878f0e92bc2937a9f498d7dda572ea7ae",
+      "bytes": 1033,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 4.913241582471528e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town05-O-day/Town05-O-day-C04/seqinfo.ini",
+      "source_sha256": "aa397b9e2fd9acb92e55945acc7d2029fbefb175d990fa11391b6b4a88d672a7",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "22a5bf47bce40b91e425fcb6aeb333f25ac2ab8a4f4a38d5d28cc8f3e7bce70e",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town05-O-day/C04/gt/gt.txt",
+      "source_sha256": "e556336947e095cd765b82907f9ea3f3fa5325129d67a547ee9bd24e681e4a63",
+      "source_bytes": 805444,
+      "extraction": "verbatim",
+      "sha256": "e556336947e095cd765b82907f9ea3f3fa5325129d67a547ee9bd24e681e4a63",
+      "bytes": 805444,
+      "validation": {
+        "rows": 23794,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town05/camera_info/camera_5.txt",
+      "source_sha256": "9a2f87a5dc77bd8686afe6d038dd60be35b643f387c61956bd2dbc9c4d4c19f3",
+      "source_bytes": 1244,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "4c2643210665d96912274cecb688e7a448115ac851d49aa4f18548e58506e52c",
+      "bytes": 1044,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 2.0472195458864917e-06
+      }
+    },
+    {
+      "path": "seqinfos/Town05-O-day/Town05-O-day-C05/seqinfo.ini",
+      "source_sha256": "e3456811cb5734bfd110704c1a4a94730a714e8c79ea4db1dd67c46ea2512265",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "fcf4ba8c7d657aad74208c1f6376db318c5099112df47b230097f52c1f2fbb56",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town05-O-day/C05/gt/gt.txt",
+      "source_sha256": "48bd72ca1f02b0214f57a04941c4a16dc752f4f94093766a68780dfd683c0f07",
+      "source_bytes": 565234,
+      "extraction": "verbatim",
+      "sha256": "48bd72ca1f02b0214f57a04941c4a16dc752f4f94093766a68780dfd683c0f07",
+      "bytes": 565234,
+      "validation": {
+        "rows": 16636,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "path": "calibration/overlapping/Town05/camera_info/camera_6.txt",
+      "source_sha256": "9324c0b721fe9f97451ede0cb81f686e2f0d338570c472a04278bad2d94ed25e",
+      "source_bytes": 1241,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "2c01d1ac997d6822b86a25c80051a2678b58cad1c7a71a92d389f862f3f14321",
+      "bytes": 1041,
+      "validation": {
+        "fields": [
+          "extrinsic_matrix",
+          "intrinsic_matrix",
+          "pitch",
+          "roll",
+          "x",
+          "y",
+          "yaw",
+          "z"
+        ],
+        "matrix_origin_residual_m": 4.0520512811781373e-07
+      }
+    },
+    {
+      "path": "seqinfos/Town05-O-day/Town05-O-day-C06/seqinfo.ini",
+      "source_sha256": "818a8892f919bfe95d13e2d4acb1ed88a2bf07c7e08519fd66f4ec6ea952108a",
+      "source_bytes": 326,
+      "extraction": "embedded payload verified against Git LFS oid and size",
+      "sha256": "7c812bde4e9cdbe930f1ad0f8e66d23299151e5684ed57d3a7703c2211f29b50",
+      "bytes": 128,
+      "validation": {
+        "fps": 10,
+        "frames": 1800,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "train/Town05-O-day/C06/gt/gt.txt",
+      "source_sha256": "2bb863f9b1b0ffe48b50785f6ba05a035d8015adda8c13e641341c462d144d24",
+      "source_bytes": 513615,
+      "extraction": "verbatim",
+      "sha256": "2bb863f9b1b0ffe48b50785f6ba05a035d8015adda8c13e641341c462d144d24",
+      "bytes": 513615,
+      "validation": {
+        "rows": 14796,
+        "first_frame": 1,
+        "last_frame": 1800,
+        "duplicate_frame_id_rows": 0,
+        "nonpositive_size": 0,
+        "columns_7_10": [
+          [
+            1,
+            3,
+            -1,
+            -1
+          ]
+        ]
+      }
+    }
+  ]
+}
