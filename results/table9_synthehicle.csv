@@ -1,0 +1,16 @@
+town,condition,cameras,pairs_scored,candidates,comparisons,cameras_passing_rule,MAE_before_s,MAE_after_s
+Town01,nominal,4,4,6,32,4,0.0,0.09560602
+Town01,constant,4,4,6,32,4,5.0,0.0974464
+Town01,step,4,4,6,32,4,2.5,0.08137654
+Town02,nominal,3,2,3,16,3,0.0,1.48968985
+Town02,constant,3,2,3,16,1,5.0,1.64529788
+Town02,step,3,2,3,16,2,2.5,0.81249584
+Town03,nominal,8,16,28,128,8,0.0,0.12883629
+Town03,constant,8,16,28,128,8,5.0,0.16028543
+Town03,step,8,16,28,128,8,2.5,0.26016606
+Town04,nominal,4,4,6,32,4,0.0,0.28750396
+Town04,constant,4,4,6,32,4,5.0,0.63355186
+Town04,step,4,4,6,32,4,2.5,0.41897563
+Town05,nominal,6,9,15,72,6,0.0,0.15083832
+Town05,constant,6,9,15,72,6,5.0,0.09378798
+Town05,step,6,9,15,72,6,2.5,0.15627739

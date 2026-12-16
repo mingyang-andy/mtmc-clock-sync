@@ -1,0 +1,237 @@
+{
+  "descriptive_sensitivity_only": {
+    "Base": {
+      "equal_scene_mean": 45.592831849999996,
+      "scene_scores_weighted_by_gt_identity_count": 40.90018316883818,
+      "count_aggregate_separate_assignments": 36.30324030549661
+    },
+    "Base + CLM": {
+      "equal_scene_mean": 45.42105919,
+      "scene_scores_weighted_by_gt_identity_count": 40.60516173340248,
+      "count_aggregate_separate_assignments": 35.87768193426091
+    },
+    "Hybrid": {
+      "equal_scene_mean": 47.691168819999994,
+      "scene_scores_weighted_by_gt_identity_count": 42.79406568838174,
+      "count_aggregate_separate_assignments": 38.04151144225652
+    },
+    "Fixed prior without corrections": {
+      "equal_scene_mean": 47.43047103,
+      "scene_scores_weighted_by_gt_identity_count": 42.736080148008305,
+      "count_aggregate_separate_assignments": 38.09487541917086
+    },
+    "Ours": {
+      "equal_scene_mean": 48.892672285,
+      "scene_scores_weighted_by_gt_identity_count": 43.44773136085062,
+      "count_aggregate_separate_assignments": 38.157414853492504
+    }
+  },
+  "ours_minus_other_pp": {
+    "Base": {
+      "equal_scene_mean": 3.2998404350000072,
+      "scene_scores_weighted_by_gt_identity_count": 2.547548192012435,
+      "count_aggregate_separate_assignments": 1.8541745479958962
+    },
+    "Base + CLM": {
+      "equal_scene_mean": 3.471613095000002,
+      "scene_scores_weighted_by_gt_identity_count": 2.8425696274481353,
+      "count_aggregate_separate_assignments": 2.2797329192315914
+    },
+    "Hybrid": {
+      "equal_scene_mean": 1.201503465000009,
+      "scene_scores_weighted_by_gt_identity_count": 0.6536656724688754,
+      "count_aggregate_separate_assignments": 0.11590341123598336
+    },
+    "Fixed prior without corrections": {
+      "equal_scene_mean": 1.4622012550000036,
+      "scene_scores_weighted_by_gt_identity_count": 0.7116512128423125,
+      "count_aggregate_separate_assignments": 0.06253943432164277
+    }
+  },
+  "recovery_seconds": {
+    "n_total": 120,
+    "n_in_range": 106,
+    "median": 0.0020835198708877845,
+    "p90": 1.6250000000000007,
+    "maximum": 14.850000000000003,
+    "above_0.5": 17
+  },
+  "by_scene_and_type": {
+    "S01 both": {
+      "n": 16,
+      "Base": 3.3663456218750047,
+      "Prior (fixed)": 3.0703946612499986,
+      "Ours": 0.595559517500005,
+      "Base + CLM": 3.7593595218750044
+    },
+    "S01 constant": {
+      "n": 12,
+      "Base": 4.453381482500005,
+      "Prior (fixed)": 4.2452928358333315,
+      "Ours": 0.7119447933333384,
+      "Base + CLM": 4.877274195000004
+    },
+    "S01 step": {
+      "n": 4,
+      "Base": 0.10523804000000525,
+      "Prior (fixed)": -0.45429986250000165,
+      "Ours": 0.24640369000000495,
+      "Base + CLM": 0.40561550250000633
+    },
+    "S04 both": {
+      "n": 60,
+      "Base": -0.30402316449999933,
+      "Prior (fixed)": 0.26630909383333234,
+      "Ours": 0.31034851933333535,
+      "Base + CLM": 0.42213267199999616
+    },
+    "S04 constant": {
+      "n": 40,
+      "Base": -0.5046120467499993,
+      "Prior (fixed)": 0.22464780299999873,
+      "Ours": 0.3096396920000019,
+      "Base + CLM": 0.38411211824999636
+    },
+    "S04 step": {
+      "n": 20,
+      "Base": 0.09715460000000065,
+      "Prior (fixed)": 0.3496316754999995,
+      "Ours": 0.31176617400000217,
+      "Base + CLM": 0.49817377949999575
+    }
+  },
+  "injection_unit": "Unperturbed IDF1 minus perturbed IDF1 in percentage points. Constants ±5, ±10 and steps +5, +10 s. Uses the stored in_range flags. Stratification by type is post hoc.",
+  "projection": {
+    "analysis": "Post hoc plausibility screen of fitted endpoint velocity norms, no scoring changes",
+    "threshold_m_per_s_strictly_greater_than": 100.0,
+    "unit": "Separate valid entry and exit states after cut, sample-count and minimum-speed filters. The same tracklet may contribute both states. Pairs are directed, from exit to entry, on the corrected time base, before identity linking. A pair is counted once even if both ends exceed the threshold.",
+    "scope": "No identity labels used. No estimate of incorrect links, attribution of causes, or change in IDF1.",
+    "scenes": {
+      "S01": {
+        "split": "train",
+        "tracklets": 537,
+        "valid_entry_states": {
+          "valid": 461,
+          "above_threshold": 0,
+          "percent": 0.0
+        },
+        "valid_exit_states": {
+          "valid": 459,
+          "above_threshold": 0,
+          "percent": 0.0
+        },
+        "all_valid_states": {
+          "valid": 920,
+          "above_threshold": 0,
+          "percent": 0.0
+        },
+        "scored_pairs": 39310,
+        "pairs_above_at_exit": 0,
+        "pairs_above_at_entry": 0,
+        "pairs_above_at_both": 0,
+        "pairs_above_at_either": 0,
+        "affected_pair_percent": 0.0
+      },
+      "S03": {
+        "split": "train",
+        "tracklets": 237,
+        "valid_entry_states": {
+          "valid": 147,
+          "above_threshold": 3,
+          "percent": 2.04082
+        },
+        "valid_exit_states": {
+          "valid": 152,
+          "above_threshold": 1,
+          "percent": 0.65789
+        },
+        "all_valid_states": {
+          "valid": 299,
+          "above_threshold": 4,
+          "percent": 1.33779
+        },
+        "scored_pairs": 4194,
+        "pairs_above_at_exit": 39,
+        "pairs_above_at_entry": 96,
+        "pairs_above_at_both": 0,
+        "pairs_above_at_either": 135,
+        "affected_pair_percent": 3.21888
+      },
+      "S04": {
+        "split": "train",
+        "tracklets": 576,
+        "valid_entry_states": {
+          "valid": 307,
+          "above_threshold": 13,
+          "percent": 4.23453
+        },
+        "valid_exit_states": {
+          "valid": 293,
+          "above_threshold": 11,
+          "percent": 3.75427
+        },
+        "all_valid_states": {
+          "valid": 600,
+          "above_threshold": 24,
+          "percent": 4.0
+        },
+        "scored_pairs": 23086,
+        "pairs_above_at_exit": 436,
+        "pairs_above_at_entry": 1161,
+        "pairs_above_at_both": 3,
+        "pairs_above_at_either": 1594,
+        "affected_pair_percent": 6.90462
+      },
+      "S02": {
+        "split": "validation",
+        "tracklets": 656,
+        "valid_entry_states": {
+          "valid": 548,
+          "above_threshold": 0,
+          "percent": 0.0
+        },
+        "valid_exit_states": {
+          "valid": 561,
+          "above_threshold": 5,
+          "percent": 0.89127
+        },
+        "all_valid_states": {
+          "valid": 1109,
+          "above_threshold": 5,
+          "percent": 0.45086
+        },
+        "scored_pairs": 54590,
+        "pairs_above_at_exit": 273,
+        "pairs_above_at_entry": 0,
+        "pairs_above_at_both": 0,
+        "pairs_above_at_either": 273,
+        "affected_pair_percent": 0.50009
+      },
+      "S05": {
+        "split": "validation",
+        "tracklets": 2779,
+        "valid_entry_states": {
+          "valid": 1949,
+          "above_threshold": 75,
+          "percent": 3.84813
+        },
+        "valid_exit_states": {
+          "valid": 2037,
+          "above_threshold": 90,
+          "percent": 4.41826
+        },
+        "all_valid_states": {
+          "valid": 3986,
+          "above_threshold": 165,
+          "percent": 4.13949
+        },
+        "scored_pairs": 524522,
+        "pairs_above_at_exit": 21921,
+        "pairs_above_at_entry": 19688,
+        "pairs_above_at_both": 629,
+        "pairs_above_at_either": 40980,
+        "affected_pair_percent": 7.81283
+      }
+    }
+  }
+}
